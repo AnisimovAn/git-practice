@@ -1,2 +1,2 @@
 # Git practice
-Robot
+- Добавлена новая строка 
